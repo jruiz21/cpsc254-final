@@ -7,8 +7,8 @@ Tell it your location, craving, budget, and hunger level — it tells you exactl
  
 1. Clone the repo and enter the directory:
    ```
-   git clone <your-repo-url>
-   cd W2Eat
+   git clone https://github.com/jruiz21/cpsc254-final.git
+   cd cpsc254-final
    ```
  
 2. Install dependencies:
